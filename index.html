@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link href="/src/styles.css" rel="stylesheet" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite + TS</title>
+  </head>
+  <body>
+    <section
+        class="flex w-full min-h-[100vh] bg-light-dark justify-center pt-[134px] px-[30px]"
+        >
+        <div class="flex flex-col max-w-[484px] gap-y-[16px] w-full">
+          <div class="p-6 pb-2 bg-deep-dark rounded-[10px] flex flex-col gap-y-[30px]">
+            <div class="flex justify-between items-start">
+              <div class="flex flex-col gap-y-[4px]" >
+                <h1 class="text-white font-inter text-[14px] font-normal">Better Lerp</h1>
+                <p class="text-gray text-[10px] max-w-[161px]">
+                Lerp function that stays constant no matter the frame rate
+                </p>
+              </div>
+              <div class="flex gap-x-[11px] text-gray font-normal font-inter items-center text-[8px] text-right">
+                <span class="max-w-[62px]">Based on a talk by Freya Holmér</span>
+                <div class="inline-flex self-start items-center justify-center shrink-0 w-4 h-4 rounded-full bg-[#909090] text-[#0f0f0f] text-xs font-bold">i</div>
+              </div>
+            </div>
+            <div class="h-[200px]">
+              <canvas id="graph_canvas" class="w-full h-full"/>
+            </div>
+            <div class="w-full pt-[4px] flex flex-row px-[62px] gap-x-[8px]">
+              <label for="r_range" class="font-inter text-white text-[10px]">r</label>
+              <input id="r_range" type="range" class="range-input" value="0.001" min="0" max="1" step="0.001" />
+              <label for="r_range" class="hidden">value</label>
+              <input id="r_value" class="range-value" type="number" min="0" max="1" step="0.001" />
+            </div>
+          </div>
+
+          <div class="graphs-container bg-deep-dark rounded-[10px]">
+            <div class="graph-wrapper">
+            </div>
+            <div class="ranges-container">
+              <div class="range-wrapper">
+                <span>
+              </div>
+            </div>
+
+            <div id="balls_container" class="balls-container">
+              <div id="mouse_ball" class="ball mouse-ball"></div>
+              <div id="lerp_ball" class="ball lerp-ball"></div>
+            </div>
+
+          </div>
+        </div>
+    </section>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

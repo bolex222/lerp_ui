@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-deep-dark: #0f0f0f;
+  --color-light-dark: #202020;
+  --color-blue: #146cf0;
+  --color-gray: #8e8e8e;
+
+  --spacing-box: 480px;
+
+  /* Fonts */
+
+  --font-inter: "Inter", sans-serif;
+}
+
+/* https://stackoverflow.com/questions/37393196/css-styling-range-input */
+.range-input {
+  width: 100%;
+}
+
+.range-input::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 8.4px;
+  cursor: pointer;
+  /* background: #1f1f1f; */
+  border-radius: 1.3px;
+  border: 0.2px solid #010101;
+}
+
+.range-input::-moz-range-track {
+  width: 100%;
+  height: 8.4px;
+  cursor: pointer;
+  background: purple;
+  border-radius: 1.3px;
+  border: 0.2px solid #010101;
+}
+
+.range-input::-ms-track {
+  width: 100%;
+  height: 8.4px;
+  cursor: pointer;
+  background: transparent;
+  border-color: transparent;
+  border-width: 16px 0;
+  color: transparent;
+}
+
+.range-input::-ms-fill-lower {
+  background: red;
+  border: 0.2px solid #010101;
+  border-radius: 2.6px;
+}
+
+.range-input:focus::-ms-fill-lower {
+  background: orange;
+}
+
+.range-input::-ms-fill-upper {
+  background: pink;
+  border: 0.2px solid #010101;
+  border-radius: 2.6px;
+}
+
+.range-input:focus::-ms-fill-upper {
+  background: green;
+}
